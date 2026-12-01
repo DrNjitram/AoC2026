@@ -18,7 +18,7 @@ fn part1(input: &str) -> i64 {
     let vals: Vec<i64> = input.lines().map(|x| x.parse().unwrap()).collect();
     let mut occurences: Vec<(i64, usize)> = count_occurences(&vals, false);
     occurences.truncate(3);
-    occurences.iter().map(|x| x.0).fold(1, |acc, x| acc * x)
+    occurences.iter().map(|x| x.0).product()
 }
 
 #[aoc(day1, part2)]
@@ -26,5 +26,5 @@ fn part2(input: &str) -> i64 {
     let vals: Vec<i64> = input.lines().map(|x| x.parse().unwrap()).collect();
     let mut occurences: Vec<(i64, usize)> = count_occurences(&vals, true);
     occurences.truncate(3);
-    occurences.iter().map(|x| x.0).fold(1, |acc, x| acc * x)
+    occurences.iter().map(|x| x.0).product()
 }
