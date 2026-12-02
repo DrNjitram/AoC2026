@@ -1,3 +1,4 @@
+#![allow(non_snake_case)]
 #[macro_use]
 extern crate aoc;
 
@@ -6,3 +7,4 @@ pub mod register {
 }
 
 pub mod day1;
+pub mod day2;
